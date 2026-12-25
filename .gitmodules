@@ -1,0 +1,6 @@
+[submodule "framework"]
+	path = framework
+	url = https://github.com/StalePixels/next-fpga-framework.git
+[submodule "third_party/t65"]
+	path = third_party/t65
+	url = https://github.com/mist-devel/T65.git
