@@ -148,6 +148,7 @@ That puts in a coin at frame 200, presses the button for the difficulty screen a
 | `games/` | The template for the game file |
 | `sim/` | The simulation |
 | `third_party/t65/` | Submodule with the T65, the 6502, never edited here |
+| `art/` | The core's picture in the Next's core menu, and the script that draws it (it needs Pillow) |
 | `spun/` | The script that makes the package for SPUN, the Next's package manager, and its README |
 | `tools/` | The script that adds the 6502's notice to `NOTICES.TXT` |
 | `framework/` | Submodule with the shell, never edited here |

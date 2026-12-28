@@ -17,7 +17,8 @@ import zipfile
 
 HERE = pathlib.Path(__file__).resolve().parent
 TOP = HERE.parent
-CORE_FILES = ("core.bit", "core2.bit", "core3.bit", "core.cfg", "shell.cfg", "NOTICES.TXT")
+CORE_FILES = ("core.bit", "core2.bit", "core3.bit", "core.cfg", "shell.cfg", "NOTICES.TXT",
+              "core.nxi")
 LIMIT = 4 * 1024 * 1024         # of a package on SPUN
 
 if len(sys.argv) < 2:
